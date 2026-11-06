@@ -1,0 +1,15 @@
+---
+title: "Kernel optimization I: memory"
+subtitle: "Systems for LLMs · Session 5.2"
+format: llmsys-revealjs
+draft: true
+---
+
+## Outline
+
+Students take a naive GEMM to a tiled, register-blocked kernel and learn the memory rules that apply to every later kernel.
+
+## References
+
+::: {#refs}
+:::

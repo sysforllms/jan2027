@@ -1,0 +1,7 @@
+# Cohort profile. Render with: QUARTO_PROFILE=2027-08 quarto render
+project:
+  output-dir: _site/2027-08
+website:
+  site-url: https://sys4llm.github.io/2027-08/
+cohort: "2027-08"
+code-repo: sys4llm/code-2027-08

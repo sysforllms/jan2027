@@ -1,0 +1,16 @@
+---
+title: "11.1 Request lifecycle and serving benchmarks"
+draft: true
+session: 11-1-serving-benchmarks
+runtime: colab-free
+---
+
+The inference block opens with one benchmark harness, and every later inference session reports its gain on it.
+
+## Materials
+
+- [Slides](slides.qmd)
+
+## Reading
+
+Ch 1, 16; DistServe paper for goodput.

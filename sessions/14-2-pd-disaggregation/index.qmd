@@ -1,0 +1,16 @@
+---
+title: "14.2 PD disaggregation, KV transfer, Dynamo"
+draft: true
+session: 14-2-pd-disaggregation
+runtime: h200
+---
+
+Separating prefill and decode onto different GPUs removes their interference and lets each phase scale to its own SLO, at the cost of moving the KV cache.
+
+## Materials
+
+- [Slides](slides.qmd)
+
+## Reading
+
+Ch 4, 15, 17–18.

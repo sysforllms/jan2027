@@ -1,0 +1,16 @@
+---
+title: "7.1 Streams, CUDA graphs, launch overhead"
+draft: true
+session: 07-1-streams-cuda-graphs
+runtime: colab-free
+---
+
+At small batch, decode is bound by launch and CPU overhead; streams and CUDA graphs remove it.
+
+## Materials
+
+- [Slides](slides.qmd)
+
+## Reading
+
+Ch 10–12.

@@ -1,0 +1,16 @@
+---
+title: "12.2 Serving engines: vLLM, SGLang, constrained decoding"
+draft: true
+session: 12-2-serving-engines
+runtime: colab-paid
+---
+
+vLLM and SGLang assemble the pieces of 11.2 and 12.1 with CUDA graphs, fused kernels and an API server; students read both architectures against their own scheduler.
+
+## Materials
+
+- [Slides](slides.qmd)
+
+## Reading
+
+Ch 15–16; SGLang paper.

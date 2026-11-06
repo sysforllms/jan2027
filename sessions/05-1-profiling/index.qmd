@@ -1,0 +1,16 @@
+---
+title: "5.1 Measurement and profiling"
+draft: true
+session: 05-1-profiling
+runtime: h200
+---
+
+No optimization claim stands without a controlled measurement; this session teaches the discipline and the tools together.
+
+## Materials
+
+- [Slides](slides.qmd)
+
+## Reading
+
+Ch 8, 13; Ch 3 on clocks and ECC.

@@ -1,0 +1,16 @@
+---
+title: "17.2 Asynchronous RL and distillation"
+draft: true
+session: 17-2-async-rl-distillation
+runtime: h200
+---
+
+Asynchronous RL removes the wait for the longest rollout by letting the policy lag; on-policy distillation replaces sparse rewards with dense teacher supervision on the same rollout machinery.
+
+## Materials
+
+- [Slides](slides.qmd)
+
+## Reading
+
+AReaL paper; Thinking Machines, "On-Policy Distillation".

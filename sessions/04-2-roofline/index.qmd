@@ -1,0 +1,16 @@
+---
+title: "4.2 Roofline and transformer execution"
+draft: true
+session: 04-2-roofline
+runtime: colab-free
+---
+
+The roofline predicts whether each operator of the running model is compute-bound or memory-bound before any profiling.
+
+## Materials
+
+- [Slides](slides.qmd)
+
+## Reading
+
+Ch 6, 9; Scaling Book, transformer math chapter.

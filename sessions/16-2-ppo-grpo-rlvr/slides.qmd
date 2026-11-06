@@ -1,0 +1,15 @@
+---
+title: "Post-Training II: PPO, GRPO, RLVR"
+subtitle: "Systems for LLMs · Session 16.2"
+format: llmsys-revealjs
+draft: true
+---
+
+## Outline
+
+RL for LLMs spends most of its time generating rollouts; each algorithm is taught with the compute its terms demand.
+
+## References
+
+::: {#refs}
+:::

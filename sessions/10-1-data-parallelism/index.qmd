@@ -1,0 +1,16 @@
+---
+title: "10.1 Data parallelism: DDP, ZeRO, FSDP"
+draft: true
+session: 10-1-data-parallelism
+runtime: h200
+---
+
+Data parallelism scales the batch; ZeRO and FSDP remove its memory redundancy at the price of more communication.
+
+## Materials
+
+- [Slides](slides.qmd)
+
+## Reading
+
+Ch 13; Wu Ch 3–5; Playbook, data parallelism chapter.

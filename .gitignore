@@ -1,0 +1,4 @@
+/.quarto/
+/_site/
+schedule.qmd
+**/*.quarto_ipynb

@@ -1,0 +1,16 @@
+---
+title: "16.2 Post-Training II: PPO, GRPO, RLVR"
+draft: true
+session: 16-2-ppo-grpo-rlvr
+runtime: colab-paid
+---
+
+RL for LLMs spends most of its time generating rollouts; each algorithm is taught with the compute its terms demand.
+
+## Materials
+
+- [Slides](slides.qmd)
+
+## Reading
+
+Lambert, policy-gradient and RLVR chapters.

@@ -1,0 +1,328 @@
+cohort: 2027-01
+code_repo: sys4llm/code-2027-01
+commit: uncommitted
+generated: '2026-11-05'
+buffer_weeks:
+- 8
+- 18
+sessions:
+- id: 01-1-systems-map
+  number: '1.1'
+  title: LLM systems map
+  owner: A
+  week: 1
+  date: '2027-01-12'
+  runtime: h200
+  lecture: null
+  labs: []
+  assignments: []
+- id: 01-2-llm-foundations
+  number: '1.2'
+  title: LLM foundations
+  owner: A
+  week: 1
+  date: '2027-01-15'
+  runtime: colab-free
+  lecture: null
+  labs: []
+  assignments: []
+- id: 02-1-llm-implementation
+  number: '2.1'
+  title: LLM implementation
+  owner: A
+  week: 2
+  date: '2027-01-19'
+  runtime: colab-free
+  lecture: null
+  labs: []
+  assignments: []
+- id: 02-2-modern-architectures
+  number: '2.2'
+  title: Modern architectures
+  owner: A
+  week: 2
+  date: '2027-01-22'
+  runtime: colab-free
+  lecture: null
+  labs: []
+  assignments: []
+- id: 03-1-mixture-of-experts
+  number: '3.1'
+  title: Mixture of experts
+  owner: A
+  week: 3
+  date: '2027-01-26'
+  runtime: h200
+  lecture: null
+  labs: []
+  assignments: []
+- id: 03-2-gpu-architecture
+  number: '3.2'
+  title: GPU architecture
+  owner: A
+  week: 3
+  date: '2027-01-29'
+  runtime: h200
+  lecture: null
+  labs: []
+  assignments: []
+- id: 04-1-cuda-programming
+  number: '4.1'
+  title: CUDA programming, occupancy
+  owner: A
+  week: 4
+  date: '2027-02-02'
+  runtime: colab-free
+  lecture: null
+  labs: []
+  assignments: []
+- id: 04-2-roofline
+  number: '4.2'
+  title: Roofline and transformer execution
+  owner: A
+  week: 4
+  date: '2027-02-05'
+  runtime: colab-free
+  lecture: null
+  labs: []
+  assignments: []
+- id: 05-1-profiling
+  number: '5.1'
+  title: Measurement and profiling
+  owner: A
+  week: 5
+  date: '2027-02-09'
+  runtime: h200
+  lecture: null
+  labs: []
+  assignments: []
+- id: 05-2-kernels-memory
+  number: '5.2'
+  title: 'Kernel optimization I: memory'
+  owner: A
+  week: 5
+  date: '2027-02-12'
+  runtime: colab-free
+  lecture: null
+  labs: []
+  assignments: []
+- id: 06-1-kernels-compute-fusion
+  number: '6.1'
+  title: 'Kernel optimization II: compute, precision, fusion'
+  owner: A
+  week: 6
+  date: '2027-02-16'
+  runtime: colab-paid
+  lecture: null
+  labs: []
+  assignments: []
+- id: 06-2-attention-kernels
+  number: '6.2'
+  title: Attention kernels
+  owner: A
+  week: 6
+  date: '2027-02-19'
+  runtime: colab-paid
+  lecture: null
+  labs: []
+  assignments: []
+- id: 07-1-streams-cuda-graphs
+  number: '7.1'
+  title: Streams, CUDA graphs, launch overhead
+  owner: A
+  week: 7
+  date: '2027-02-23'
+  runtime: colab-free
+  lecture: null
+  labs: []
+  assignments: []
+- id: 07-2-compilers-triton
+  number: '7.2'
+  title: torch.compile, Triton, cuTile
+  owner: A
+  week: 7
+  date: '2027-02-26'
+  runtime: colab-free
+  lecture: null
+  labs: []
+  assignments: []
+- id: 09-1-single-gpu-training
+  number: '9.1'
+  title: Training on one GPU
+  owner: A
+  week: 9
+  date: '2027-03-09'
+  runtime: colab-paid
+  lecture: null
+  labs: []
+  assignments: []
+- id: 09-2-collectives-nccl
+  number: '9.2'
+  title: Collectives, NCCL, topology, overlap
+  owner: A
+  week: 9
+  date: '2027-03-12'
+  runtime: h200
+  lecture: null
+  labs: []
+  assignments: []
+- id: 10-1-data-parallelism
+  number: '10.1'
+  title: 'Data parallelism: DDP, ZeRO, FSDP'
+  owner: B
+  week: 10
+  date: '2027-03-16'
+  runtime: h200
+  lecture: null
+  labs: []
+  assignments: []
+- id: 10-2-model-parallelism
+  number: '10.2'
+  title: 'Model parallelism: TP, SP, PP; CP and EP overview'
+  owner: B
+  week: 10
+  date: '2027-03-19'
+  runtime: h200
+  lecture: null
+  labs: []
+  assignments: []
+- id: 11-1-serving-benchmarks
+  number: '11.1'
+  title: Request lifecycle and serving benchmarks
+  owner: B
+  week: 11
+  date: '2027-03-23'
+  runtime: colab-free
+  lecture: null
+  labs: []
+  assignments: []
+- id: 11-2-kv-cache
+  number: '11.2'
+  title: 'KV cache: sizing, PagedAttention, prefix caching'
+  owner: B
+  week: 11
+  date: '2027-03-26'
+  runtime: colab-paid
+  lecture: null
+  labs: []
+  assignments: []
+- id: 12-1-continuous-batching
+  number: '12.1'
+  title: Continuous batching and scheduling
+  owner: B
+  week: 12
+  date: '2027-03-30'
+  runtime: colab-paid
+  lecture: null
+  labs: []
+  assignments: []
+- id: 12-2-serving-engines
+  number: '12.2'
+  title: 'Serving engines: vLLM, SGLang, constrained decoding'
+  owner: B
+  week: 12
+  date: '2027-04-02'
+  runtime: colab-paid
+  lecture: null
+  labs: []
+  assignments: []
+- id: 13-1-quantization
+  number: '13.1'
+  title: Quantization
+  owner: B
+  week: 13
+  date: '2027-04-06'
+  runtime: colab-paid
+  lecture: null
+  labs: []
+  assignments: []
+- id: 13-2-speculative-decoding
+  number: '13.2'
+  title: Speculative decoding
+  owner: B
+  week: 13
+  date: '2027-04-09'
+  runtime: colab-paid
+  lecture: null
+  labs: []
+  assignments: []
+- id: 14-1-distributed-inference
+  number: '14.1'
+  title: 'Distributed inference: TP, EP, data-parallel attention'
+  owner: B
+  week: 14
+  date: '2027-04-13'
+  runtime: h200
+  lecture: null
+  labs: []
+  assignments: []
+- id: 14-2-pd-disaggregation
+  number: '14.2'
+  title: PD disaggregation, KV transfer, Dynamo
+  owner: B
+  week: 14
+  date: '2027-04-16'
+  runtime: h200
+  lecture: null
+  labs: []
+  assignments: []
+- id: 15-1-agents
+  number: '15.1'
+  title: 'Agents: architecture, execution, agentic workloads'
+  owner: B
+  week: 15
+  date: '2027-04-20'
+  runtime: colab-free
+  lecture: null
+  labs: []
+  assignments: []
+- id: 15-2-agents-for-kernels
+  number: '15.2'
+  title: Agents for performance optimization
+  owner: B
+  week: 15
+  date: '2027-04-23'
+  runtime: colab-paid
+  lecture: null
+  labs: []
+  assignments: []
+- id: 16-1-sft-peft-dpo
+  number: '16.1'
+  title: 'Post-Training I: SFT, PEFT, DPO'
+  owner: B
+  week: 16
+  date: '2027-04-27'
+  runtime: colab-paid
+  lecture: null
+  labs: []
+  assignments: []
+- id: 16-2-ppo-grpo-rlvr
+  number: '16.2'
+  title: 'Post-Training II: PPO, GRPO, RLVR'
+  owner: B
+  week: 16
+  date: '2027-04-30'
+  runtime: colab-paid
+  lecture: null
+  labs: []
+  assignments: []
+- id: 17-1-rl-systems
+  number: '17.1'
+  title: 'Post-training systems: rollouts, verifiers, weight sync'
+  owner: B
+  week: 17
+  date: '2027-05-04'
+  runtime: h200
+  lecture: null
+  labs: []
+  assignments: []
+- id: 17-2-async-rl-distillation
+  number: '17.2'
+  title: Asynchronous RL and distillation
+  owner: B
+  week: 17
+  date: '2027-05-07'
+  runtime: h200
+  lecture: null
+  labs: []
+  assignments: []

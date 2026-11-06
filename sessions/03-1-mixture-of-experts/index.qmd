@@ -1,0 +1,16 @@
+---
+title: "3.1 Mixture of experts"
+draft: true
+session: 03-1-mixture-of-experts
+runtime: h200
+---
+
+MoE trades FLOPs for memory and communication; students quantify all three for Qwen3-30B-A3B.
+
+## Materials
+
+- [Slides](slides.qmd)
+
+## Reading
+
+DeepSeek-V3 report; Ch 15.

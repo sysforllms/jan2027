@@ -1,0 +1,15 @@
+---
+title: "CUDA programming, occupancy"
+subtitle: "Systems for LLMs · Session 4.1"
+format: llmsys-revealjs
+draft: true
+---
+
+## Outline
+
+Students write, launch, debug and size their first kernels, and bind them to PyTorch.
+
+## References
+
+::: {#refs}
+:::

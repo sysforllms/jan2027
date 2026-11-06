@@ -1,0 +1,15 @@
+---
+title: "Kernel optimization II: compute, precision, fusion"
+subtitle: "Systems for LLMs · Session 6.1"
+format: llmsys-revealjs
+draft: true
+---
+
+## Outline
+
+Tensor cores and fusion close most of the remaining gap to cuBLAS and to the roofline.
+
+## References
+
+::: {#refs}
+:::

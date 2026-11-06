@@ -1,0 +1,15 @@
+---
+title: "Request lifecycle and serving benchmarks"
+subtitle: "Systems for LLMs · Session 11.1"
+format: llmsys-revealjs
+draft: true
+---
+
+## Outline
+
+The inference block opens with one benchmark harness, and every later inference session reports its gain on it.
+
+## References
+
+::: {#refs}
+:::

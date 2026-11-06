@@ -1,0 +1,37 @@
+project:
+  type: website
+  pre-render: python3 tools/schedule.py
+  render:
+    - "*.qmd"
+    - "sessions/*/*.qmd"
+    - "!README.md"
+    - "!AGENTS.md"
+    - "!CLAUDE.md"
+
+website:
+  title: "Systems for LLMs"
+  draft-mode: gone              # pages with `draft: true` are left out of the build
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - syllabus.qmd
+      - schedule.qmd
+      - sessions.qmd
+      - projects.qmd
+      - lab-setup.qmd
+      - resources.qmd
+    right:
+      - icon: github
+        href: https://github.com/sys4llm
+  page-footer:
+    center: "Systems for LLMs · CCE, IISc Bangalore"
+
+bibliography: references.bib
+execute:
+  freeze: true                  # no code runs in CI; plots read committed data
+
+format:
+  html:
+    theme: [cosmo, theme/site.scss]
+    toc: true

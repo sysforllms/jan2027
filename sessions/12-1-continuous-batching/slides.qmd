@@ -1,0 +1,15 @@
+---
+title: "Continuous batching and scheduling"
+subtitle: "Systems for LLMs · Session 12.1"
+format: llmsys-revealjs
+draft: true
+---
+
+## Outline
+
+Iteration-level scheduling turns the serving loop from per-request to per-step, and chunked prefill controls prefill-decode interference.
+
+## References
+
+::: {#refs}
+:::

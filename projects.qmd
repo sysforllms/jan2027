@@ -1,0 +1,13 @@
+---
+title: "Projects"
+---
+
+Projects measure a real system, change it, and explain the result.
+
+Templates are in the cohort code repository under `projects/`:
+
+- `proposal.md`: problem, hypothesis, method, resources, milestones, risks.
+- `report.qmd`: report template that renders to PDF and HTML.
+- `template/`: repository skeleton with `src/`, `benchmarks/` and `results/`.
+
+Every figure in a report is produced from data in `results/` by a script in `benchmarks/`.

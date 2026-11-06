@@ -1,0 +1,16 @@
+---
+title: "15.1 Agents: architecture, execution, agentic workloads"
+draft: true
+session: 15-1-agents
+runtime: colab-free
+---
+
+An agent is a loop of model calls and tool calls; its serving profile of long shared prefixes, bursts and idle gaps differs from chat and changes which optimizations matter.
+
+## Materials
+
+- [Slides](slides.qmd)
+
+## Reading
+
+SGLang paper; ReAct paper.

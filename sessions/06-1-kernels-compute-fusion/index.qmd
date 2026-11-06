@@ -1,0 +1,16 @@
+---
+title: "6.1 Kernel optimization II: compute, precision, fusion"
+draft: true
+session: 06-1-kernels-compute-fusion
+runtime: colab-paid
+---
+
+Tensor cores and fusion close most of the remaining gap to cuBLAS and to the roofline.
+
+## Materials
+
+- [Slides](slides.qmd)
+
+## Reading
+
+Ch 8–9.

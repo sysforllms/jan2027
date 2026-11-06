@@ -1,0 +1,16 @@
+---
+title: "9.1 Training on one GPU"
+draft: true
+session: 09-1-single-gpu-training
+runtime: colab-paid
+---
+
+Training memory is weights plus gradients plus optimizer state plus activations; every distributed technique in 9.2 to 10.2 answers this accounting.
+
+## Materials
+
+- [Slides](slides.qmd)
+
+## Reading
+
+Ch 9, 13; Playbook, memory chapter.

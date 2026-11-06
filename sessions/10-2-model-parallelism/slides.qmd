@@ -1,0 +1,15 @@
+---
+title: "Model parallelism: TP, SP, PP; CP and EP overview"
+subtitle: "Systems for LLMs · Session 10.2"
+format: llmsys-revealjs
+draft: true
+---
+
+## Outline
+
+When a model no longer fits one GPU's compute or memory, tensor, sequence and pipeline parallelism split the model itself; CP and EP extend the split to long sequences and experts.
+
+## References
+
+::: {#refs}
+:::

@@ -1,0 +1,16 @@
+---
+title: "9.2 Collectives, NCCL, topology, overlap"
+draft: true
+session: 09-2-collectives-nccl
+runtime: h200
+---
+
+Every distributed technique reduces to a few collectives, and their cost model decides which technique fits which interconnect.
+
+## Materials
+
+- [Slides](slides.qmd)
+
+## Reading
+
+Ch 4.

@@ -1,0 +1,17 @@
+/*-- scss:defaults --*/
+$body-bg: #ffffff;
+$body-color: #1b1f24;
+$link-color: #1f4e79;
+$presentation-heading-color: #1f4e79;
+$presentation-font-size-root: 30px;
+$presentation-heading-font-weight: 600;
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+$font-family-monospace: "JetBrains Mono", ui-monospace, monospace;
+$code-block-font-size: 0.6em;
+
+/*-- scss:rules --*/
+.reveal .slide-number { font-size: 0.5em; }
+.reveal .footer { font-size: 0.45em; color: #6b7280; }
+.reveal table { font-size: 0.7em; }
+.reveal .callout { font-size: 0.8em; }
+.reveal .smaller { font-size: 0.8em; }

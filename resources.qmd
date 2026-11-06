@@ -1,0 +1,8 @@
+---
+title: "Resources"
+---
+
+- [Notation](notation.qmd)
+- Hugging Face: datasets and artifacts under `sys4llm`.
+- Perfetto UI for PyTorch profiler traces: <https://ui.perfetto.dev>
+- Compiler Explorer for PTX and SASS: <https://godbolt.org>

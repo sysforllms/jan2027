@@ -1,0 +1,16 @@
+---
+title: "6.2 Attention kernels"
+draft: true
+session: 06-2-attention-kernels
+runtime: colab-paid
+---
+
+FlashAttention is tiling plus online softmax plus pipelining; students build the forward pass and read FA2 to FA4 as successive answers to hardware change.
+
+## Materials
+
+- [Slides](slides.qmd)
+
+## Reading
+
+Ch 10, 13, 18; FlashAttention papers.

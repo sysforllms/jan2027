@@ -1,0 +1,15 @@
+---
+title: "Distributed inference: TP, EP, data-parallel attention"
+subtitle: "Systems for LLMs · Session 14.1"
+format: llmsys-revealjs
+draft: true
+---
+
+## Outline
+
+Large models are served across GPUs with tensor, pipeline, data and expert parallelism; the right mix depends on batch, latency target and interconnect.
+
+## References
+
+::: {#refs}
+:::

@@ -1,0 +1,16 @@
+---
+title: "17.1 Post-training systems: rollouts, verifiers, weight sync"
+draft: true
+session: 17-1-rl-systems
+runtime: h200
+---
+
+An RL system couples a serving engine, a trainer and a set of verifiers; placement, weight synchronization and reward computation decide its throughput.
+
+## Materials
+
+- [Slides](slides.qmd)
+
+## Reading
+
+HybridFlow (verl) paper; INTELLECT-3 report.

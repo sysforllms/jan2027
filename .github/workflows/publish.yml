@@ -1,0 +1,65 @@
+name: publish
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  COHORTS: "2027-01"          # cohorts rendered from source; finished cohorts live in archive/
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: pip install pyyaml
+      - name: Render cohorts
+        run: |
+          for c in $COHORTS; do
+            QUARTO_PROFILE=$c quarto render
+          done
+      - name: Slide PDFs
+        run: |
+          for c in $COHORTS; do
+            for src in sessions/*/slides.qmd; do
+              grep -q '^draft: true' "$src" && continue
+              f="_site/$c/${src%.qmd}.html"
+              npx -y decktape reveal --size 1280x720 "file://$PWD/$f" "${f%.html}.pdf"
+            done
+          done
+      - name: Archived cohorts and root redirect
+        run: |
+          cp -r archive/. _site/ 2>/dev/null || true
+          latest=$(echo $COHORTS | tr ' ' '\n' | sort | tail -1)
+          printf '<!doctype html><meta http-equiv="refresh" content="0; url=%s/">' "$latest" > _site/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

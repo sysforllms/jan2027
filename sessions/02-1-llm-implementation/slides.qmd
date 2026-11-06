@@ -1,0 +1,15 @@
+---
+title: "LLM implementation"
+subtitle: "Systems for LLMs · Session 2.1"
+format: llmsys-revealjs
+draft: true
+---
+
+## Outline
+
+Students build the running model: a Qwen3.5-style hybrid decoder that loads the Qwen3.5-0.8B text weights and matches Hugging Face logits.
+
+## References
+
+::: {#refs}
+:::

@@ -1,0 +1,14 @@
+---
+title: "Systems for LLMs"
+subtitle: "CCE, IISc Bangalore"
+toc: false
+---
+
+A course on where time, memory and money go when large language models are trained and served, and on the kernels, runtimes and distributed systems that recover them.
+
+Thirty-two sessions over 16 teaching weeks follow one running model, a Qwen3.5-style hybrid decoder, from tokenization through GPU kernels, distributed training, serving and post-training.
+
+- [Syllabus](syllabus.qmd)
+- [Schedule](schedule.qmd)
+- [Sessions](sessions.qmd)
+- [Lab setup](lab-setup.qmd)

@@ -1,0 +1,52 @@
+---
+title: "Syllabus"
+---
+
+## Goal
+
+Students leave able to predict, measure and improve the performance of LLM training and serving systems: from the roofline of one operator to the goodput of a disaggregated serving cluster.
+
+## Structure
+
+| Block | Sessions | Topics |
+|---|---|---|
+| Models | 1.1 to 3.1 | Systems map, LLM foundations, the running model, modern architectures, mixture of experts |
+| GPU foundations | 3.2 to 5.1 | GPU architecture, CUDA, roofline, measurement and profiling |
+| Kernels | 5.2 to 7.2 | Memory and compute optimization, attention kernels, CUDA graphs, torch.compile and Triton |
+| Training at scale | 9.1 to 10.2 | One-GPU training, collectives, data and model parallelism |
+| Serving | 11.1 to 14.2 | Benchmarks, KV cache, scheduling, engines, quantization, speculative decoding, distributed inference, PD disaggregation |
+| Agents and post-training | 15.1 to 17.2 | Agent workloads, agents for kernels, SFT, DPO, GRPO, RL systems, distillation |
+
+Weeks 8 and 18 are buffer weeks.
+
+## Running model
+
+A Qwen3.5-style hybrid decoder, built in session 2.1 with the text weights of Qwen3.5-0.8B, is used in every later session. Qwen3-30B-A3B serves as the MoE model from session 3.1.
+
+## Assessment
+
+| Component | Weight |
+|---|---|
+| Experiment-and-analysis assignments | TBD |
+| Proctored quizzes | TBD |
+| Project | TBD |
+
+Assignments are course-specific experiments: every result comes from a measurement recorded in the submitted notebook, with analysis grounded in the roofline and profiler evidence.
+
+## Compute
+
+Labs state their runtime: `colab-free`, `colab-paid`, `h200` or `gb10`. Compute beyond the Colab free tier is paid by students. See [Lab setup](lab-setup.qmd).
+
+## Communication
+
+Announcements, questions and lecture recordings: the course Discord, open to enrolled students.
+
+## Texts
+
+- Fregly, *AI Systems Performance Engineering* (O'Reilly, 2025). Main reference; "Ch n" refers to this book.
+- Raschka, *Build a Large Language Model (From Scratch)*.
+- Hwu, Kirk and El Hajj, *Programming Massively Parallel Processors*, 4th ed.
+- Austin et al., *How to Scale Your Model*.
+- Hugging Face, *The Ultra-Scale Playbook*.
+- Wu, *Distributed AI Systems*.
+- Lambert, *RLHF Book*.

@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  COHORTS: "2027-01"          # cohorts rendered from source; finished cohorts live in archive/
+  COHORTS: "2027-01"          # the one cohort this repo publishes, at sysforllms.github.io/jan2027/
 
 jobs:
   build:
@@ -38,21 +38,16 @@ jobs:
       - name: Slide PDFs
         run: |
           for c in $COHORTS; do
-            for src in sessions/*/slides.qmd; do
+            for src in sessions/*/*/slides.qmd; do
               grep -q '^draft: true' "$src" && continue
               f="_site/$c/${src%.qmd}.html"
               npx -y decktape reveal --size 1280x720 "file://$PWD/$f" "${f%.html}.pdf"
             done
           done
-      - name: Archived cohorts and root redirect
-        run: |
-          cp -r archive/. _site/ 2>/dev/null || true
-          latest=$(echo $COHORTS | tr ' ' '\n' | sort | tail -1)
-          printf '<!doctype html><meta http-equiv="refresh" content="0; url=%s/">' "$latest" > _site/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
+          path: _site/${{ env.COHORTS }}
 
   deploy:
     needs: build

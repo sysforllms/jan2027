@@ -1,29 +1,28 @@
 project:
   type: website
-  pre-render: python3 tools/schedule.py
   render:
-    - "*.qmd"
-    - "sessions/*/*.qmd"
-    - "!README.md"
-    - "!AGENTS.md"
-    - "!CLAUDE.md"
+    - "index.qmd"
+    - "sessions/*/*/*.qmd"
+
+profile:
+  default: 2027-01
 
 website:
   title: "Systems for LLMs"
+  search: false
   draft-mode: gone              # pages with `draft: true` are left out of the build
   navbar:
+    background: primary
     left:
-      - href: index.qmd
-        text: Home
-      - syllabus.qmd
-      - schedule.qmd
-      - sessions.qmd
-      - projects.qmd
-      - lab-setup.qmd
-      - resources.qmd
+      - href: index.qmd#overview
+        text: Overview
+      - href: index.qmd#syllabus
+        text: Syllabus
+      - href: index.qmd#schedule
+        text: Schedule
     right:
       - icon: github
-        href: https://github.com/sys4llm
+        href: https://github.com/sysforllms
   page-footer:
     center: "Systems for LLMs · CCE, IISc Bangalore"
 
@@ -35,3 +34,4 @@ format:
   html:
     theme: [cosmo, theme/site.scss]
     toc: true
+    callout-appearance: simple

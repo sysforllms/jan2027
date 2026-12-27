@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Save one PNG per slide of a rendered RevealJS deck, for review of layout.
 
-    python tools/capture.py _site/2027-01/sessions/06-2-attention-kernels/slides.html out/
+    python tools/capture.py _site/2027-01/sessions/gpu/07-attention-kernels/slides.html out/
 """
 import sys
 from pathlib import Path

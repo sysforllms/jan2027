@@ -2,6 +2,6 @@
 project:
   output-dir: _site/2027-01
 website:
-  site-url: https://sys4llm.github.io/2027-01/
+  site-url: https://sysforllms.github.io/jan2027/
 cohort: "2027-01"
-code-repo: sys4llm/code-2027-01
+code-repo: sysforllms/code-jan2027

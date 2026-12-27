@@ -37,6 +37,7 @@ jobs:
           done
       - name: Slide PDFs
         run: |
+          shopt -s nullglob          # no slide sources in the repo: skip instead of failing
           for c in $COHORTS; do
             for src in sessions/*/*/slides.qmd; do
               grep -q '^draft: true' "$src" && continue

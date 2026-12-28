@@ -11,6 +11,9 @@ website:
   title: "Systems for LLMs"
   search: false
   draft-mode: gone              # pages with `draft: true` are left out of the build
+  google-analytics:
+    tracking-id: "G-LLD65KQHZH"
+    anonymize-ip: true
   navbar:
     background: primary
     left:

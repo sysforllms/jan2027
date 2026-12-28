@@ -32,12 +32,19 @@ Molecule AI
 
 This course covers the hardware and software systems behind large language model training and serving. Topics span modern LLM architectures, GPU programming and the CUDA stack, performance profiling, distributed training, serving engines, agents, and post-training systems. Participants will gain systems intuition for analyzing bottlenecks and optimizing latency, throughput, and scalability on real hardware.
 
-**Prerequisites**: Familiarity with Python, PyTorch, and basic Deep Lerning concepts. Prior experience with CUDA programming is helpful but not required.
+**Prerequisites**: Working knowledge of Python, basic familiarity with deep learning, C/C++, linear algebra, and computer architecture. Prior exposure to PyTorch, LLMs, parallel computing, or CUDA is helpful but not required.
 
 
 ## Logistics
 
-**Lectures**: Tues & Fri, 7:00 PM- 8:30 PM
+**Registration**: Through the [CCE, IISc course page](https://cce.iisc.ac.in/courses/systems-for-large-language-models-llms/). **Apply by 5 January 2027**. 
+
+**Queries**: 
+
+- Course registration related :  [office.cce@iisc.ac.in](mailto:office.cce@iisc.ac.in).
+- Course content and logistics :  [llmcourse.iisc@gmail.com](mailto:llmcourse.iisc@gmail.com)
+
+**Lectures**: Start 19 January 2027. *Tue & Fri, 7:00 PM - 8:30 PM IST*, Delivered online.
 
 **Recordings**: Will be shared as Youtube links on the course Discord forum.
 

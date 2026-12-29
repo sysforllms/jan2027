@@ -23,6 +23,10 @@ website:
         text: Syllabus
       - href: index.qmd#schedule
         text: Schedule
+      - href: index.qmd#prerequisites
+        text: Compute
+      - href: index.qmd#logistics
+        text: Logistics
     right:
       - icon: github
         href: https://github.com/sysforllms

@@ -1,3 +1,134 @@
+---
+title: "Systems for Large Language Models"
+subtitle: "From LLM Architectures to GPU Kernels, Training, Inference, and Post-Training Systems"
+---
+
+**January - May, 2027**
+
+**Centre for Continuing Education, Indian Institute of Science**
+
+
+
+::: {.callout-note title="Registration & Key Dates"}
+- **Application deadline:** 5 January 2027 · [Register via CCE, IISc](https://cce.iisc.ac.in/courses/systems-for-large-language-models-llms/)
+- **Classes start:** 19 January 2027 · Tue & Fri, 7:00–8:30 PM IST (Online Live)
+- **Queries:** Registration: [office.cce@iisc.ac.in](mailto:office.cce@iisc.ac.in) · Content and logistics: [llmcourse.iisc@gmail.com](mailto:llmcourse.iisc@gmail.com)
+:::
+
+## Overview {#overview}
+
+This course covers the Hardware and Software Systems behind Large Language Models training and serving. Topics span modern LLM architectures, GPU programming and the CUDA stack, performance profiling, distributed training, serving engines, agents, and post-training systems. 
+
+The course takes an implementation-driven approach. Participants will build components of modern LLM systems, investigate their execution on GPUs, identify bottlenecks and evaluate optimization strategies. Participants will gain systems intuition for prediction, analyzing bottlenecks and optimizing latency, throughput, and scalability on hardware.
+
+
+### Learning outcomes
+
+By the end of the course, participants can:
+
+- Derive FLOP, memory, KV-cache, and communication bounds for transformer workloads and identify compute-, memory-, or communication-bound regimes.
+- Write  and optimize GPU kernels in CUDA and Triton, including tiled GEMM, fused elementwise and norm operators, and tiled attention.
+- Profile training and inference workloads with PyTorch Profiler, Nsight Systems, and Nsight Compute to isolate hardware bottlenecks.
+- Configure and benchmark single-GPU and multi-GPU training strategies across mixed precision, activation checkpointing, NCCL collectives, DDP/FSDP, and TP/PP/EP.
+- Implement/Experiment with and benchmark core serving mechanisms (paged KV cache, prefix caching, continuous batching, quantization, speculative decoding) against serving engines like vLLM and SGLang.
+- Analyze throughput, latency, memory, and quality trade-offs across agentic serving workloads and post-training RL infrastructure.
+
+## Syllabus {#syllabus}
+
+**Introduction:** LLM systems overview, end-to-end training and serving pipelines
+
+**GPU foundations:** GPU architecture, CUDA programming, roofline analysis, benchmarking, Nsight and NCU profiling
+
+**LLM foundations:** Tokenization, transformers, GPT-2 and modern hybrid architectures, mixture of experts
+
+**Kernels:** Memory and compute optimization, tiled GEMM, operator fusion, Triton and `torch.compile`, CUDA graphs, FlashAttention
+
+**Training at scale:** Single-GPU training and memory accounting, NCCL collectives, DDP/ZeRO/FSDP, TP/PP/EP
+
+**Serving:** Request lifecycle and serving benchmarks, KV cache and PagedAttention, continuous batching, vLLM and SGLang, quantization, speculative decoding, distributed inference, PD disaggregation
+
+**Agents and post-training:** Agentic workloads, agents for kernel optimization, SFT, PEFT, DPO, PPO/GRPO/RLVR, RL systems, asynchronous RL, distillation
+
+## Schedule {#schedule}
+
+The schedule is tentative and may adjust with course pace.
+
+| Week | Session |
+|---|---|
+| 1.1 | LLM systems overview |
+| 1.2 | GPU architecture: SMs, warps, memory hierarchy, tensor cores |
+| 2.1 | CUDA programming: thread/memory hierarchy, occupancy |
+| 2.2 | Roofline analysis, profiling |
+| 3.1 | LLM foundations: tokenization, causal attention |
+| 3.2 | LLM implementation: GPT-2, FLOP/memory accounting |
+| 4.1 | Modern architectures: RMSNorm, SwiGLU, Position Encoding, Hybrid Architectures |
+| 4.2 | Mixture of experts: routing, load balancing, grouped GEMM |
+| 5.1 | Kernel optimization I: memory |
+| 5.2 | Kernel optimization II: compute, precision, fusion |
+| 6.1 | Triton and `torch.compile` |
+| 6.2 | Streams and CUDA graphs |
+| 7.1 | Attention kernels I: online softmax and tiled attention |
+| 7.2 | Attention kernels II: FlashAttention 1-4 overview |
+| 8 | *Buffer week* |
+| 9.1 | Training on single GPU |
+| 9.2 | Collectives and NCCL |
+| 10.1 | Data parallelism: DDP, ZeRO, FSDP |
+| 10.2 | Model parallelism: TP, PP, and EP |
+| 11.1 | LLM Decoding and serving benchmarks |
+| 11.2 | KV cache: sizing, PagedAttention, prefix caching |
+| 12.1 | Continuous batching and scheduling |
+| 12.2 | Serving engines: vLLM, SGLang, constrained decoding |
+| 13.1 | Quantization |
+| 13.2 | Speculative decoding  |
+| 14.1 | Distributed inference: TP, EP, data-parallel attention |
+| 14.2 | PD disaggregation, KV transfer, Dynamo |
+| 15.1 | Agents: architecture, tool calling, agentic workloads |
+| 15.2 | Agents for performance optimization |
+| 16.1 | Post-training I: CPT, SFT, PEFT |
+| 16.2 | Post-training II: PPO, GRPO, RLVR |
+| 17.1 | Post-training systems: rollouts, verifiers, weight sync |
+| 17.2 | Asynchronous RL and distillation |
+| 18 | *Buffer week* |
+
+: {tbl-colwidths="[12, 88]"}
+
+## Prerequisites & Compute {#prerequisites}
+
+### Prerequisites
+
+| Required | Recommended | Taught in the course |
+|---|---|---|
+| Python programming | PyTorch | CUDA programming and Triton |
+| Basic deep learning | Basic C/C++ | GPU architecture and profiling |
+| Linear algebra | Bash & Git | Distributed training (NCCL, FSDP, TP/PP) |
+| Basic computer architecture | Transformer familiarity | LLM serving and post-training systems |
+
+### Compute & workload
+
+- **No local GPU required:** All labs run on cloud GPUs.
+- **Single-GPU labs (majority of the term):** Free Google Colab (T4, 16 GB) covers early CUDA, GEMM, and small-model labs. Mid-to-late labs (BF16 Tensor Cores, FlashAttention-2, 8B serving with vLLM/SGLang, GRPO) require an Ampere or Ada GPU (L4 24 GB or A100 40/80 GB), available through standalone **Colab Pro** (100 compute units/month) or **Google AI Pro** (₹1,950/month in India as of Dec 2026; includes 200 Colab compute units/month, Gemini 4, and 5 TB storage).
+- **Multi-GPU & cluster labs:** Colab provides single-GPU runtimes only. Distributed correctness exercises can run via `gloo` emulation on one GPU/CPU, on **Kaggle Notebooks (free 2× T4)** for small 2-GPU NCCL runs, or with a few hours of on-demand 2×/4× GPU cloud rental (RunPod, Modal, Lambda, etc.).
+- **Profiling:** PyTorch Profiler and Nsight Systems (`nsys`) run in cloud notebooks. Because Nsight Compute (`ncu`) hardware counters are restricted inside hosted containers, instructor-captured `.ncu-rep` traces are provided for inspection in the local Nsight Compute GUI if you don't have a bare metal GPU.
+
+## Logistics {#logistics}
+
+- **Registration:** Through the [CCE, IISc course page](https://cce.iisc.ac.in/courses/systems-for-large-language-models-llms/). **Apply by 5 January 2027.**
+- **Lectures:** Start **19 January 2027**. Tue & Fri, 7:00–8:30 PM IST, delivered online live.
+- **Recordings:** Shared as YouTube links on the course Discord forum.
+- **Communication:** Course Discord forum for announcements, questions, and discussion.
+- **Queries:**
+  - Course registration: [office.cce@iisc.ac.in](mailto:office.cce@iisc.ac.in)
+  - Course content and logistics: [llmcourse.iisc@gmail.com](mailto:llmcourse.iisc@gmail.com)
+
+## Assessment {#assessment}
+
+| Component | Weight |
+|------|-----|
+| In-class quizzes | TBD |
+| Experiment-and-analysis assignments | TBD |
+| Final systems project | TBD |
+
+: {tbl-colwidths="[30, 58, 12]"}
 
 ## Instructors {#instructors}
 
@@ -7,9 +138,9 @@
 Y
 :::
 ::: {.instructor-info}
-**Yoginder Negi**
+**Yoginder Kumar Negi**
 
-Indian Institute of Science
+Principal Research Scientist, SERC, Indian Institute of Science
 
 :::
 :::
@@ -21,109 +152,22 @@ B
 ::: {.instructor-info}
 **Bhuthesh R**
 
-Molecule AI
-
+Senior Data Scientist, Molecule AI
 :::
 :::
 :::
-
-
-## Overview {#overview}
-
-This course covers the hardware and software systems behind large language model training and serving. Topics span modern LLM architectures, GPU programming and the CUDA stack, performance profiling, distributed training, serving engines, agents, and post-training systems. Participants will gain systems intuition for analyzing bottlenecks and optimizing latency, throughput, and scalability on real hardware.
-
-**Prerequisites**: Working knowledge of Python, basic familiarity with deep learning, C/C++, linear algebra, and computer architecture. Prior exposure to PyTorch, LLMs, parallel computing, or CUDA is helpful but not required.
-
-
-## Logistics
-
-**Registration**: Through the [CCE, IISc course page](https://cce.iisc.ac.in/courses/systems-for-large-language-models-llms/). **Apply by 5 January 2027**. 
-
-**Queries**: 
-
-- Course registration related :  [office.cce@iisc.ac.in](mailto:office.cce@iisc.ac.in).
-- Course content and logistics :  [llmcourse.iisc@gmail.com](mailto:llmcourse.iisc@gmail.com)
-
-**Lectures**: Start 19 January 2027. *Tue & Fri, 7:00 PM - 8:30 PM IST*, Delivered online.
-
-**Recordings**: Will be shared as Youtube links on the course Discord forum.
-
-**Communication**: Discord forum for announcements, questions, and discussions
-
-## Syllabus {#syllabus}
-
-**Introduction:** LLM systems overview 
-
-**GPU foundations:** GPU architecture, CUDA, roofline analysis, measurement and profiling
-
-**LLM foundations:** Transformers, GPT-2, modern LLM architectures, mixture of experts
-
-**Kernels:** Memory and compute optimization, attention kernels, CUDA graphs, `torch.compile`, and Triton
-
-**Training at scale:** Single-GPU training, communication collectives, data and model parallelism
-
-**Serving:** Serving benchmarks, KV cache, scheduling, serving engines, quantization, speculative decoding, distributed inference
-
-**Agents and post-training:** Agent workloads, agents for performance, RL systems
-
-## Schedule {#schedule}
-
-**Note** :  The schedule is tentative and subject to change based on the pace of the course.
-
-| Week | Session |
-|---|---|
-| 1.1 | LLM systems overview |
-| 1.2 | GPU architecture |
-| 2.1 | CUDA programming |
-| 2.2 | Roofline analysis, profiling |
-| 3.1 | LLM foundations |
-| 3.2 | LLM implementation |
-| 4.1 | Modern architectures |
-| 4.2 | Mixture of experts |
-| 5.1 | Kernel optimization I: memory |
-| 5.2 | Kernel optimization II: compute, precision, fusion |
-| 6.1 | `torch.compile`, Triton, cuTile |
-| 6.2 | Streams, CUDA graphs |
-| 7.1 |  Attention kernels |
-| 8 | *Buffer week* |
-| 9.1 | Training on one GPU |
-| 9.2 | Collectives, NCCL |
-| 10.1 | Data parallelism: DDP, ZeRO, FSDP |
-| 10.2 | Model parallelism: TP,PP and EP overview |
-| 11.1 | LLM Decoding Methods |
-| 11.2 | KV cache: sizing, PagedAttention, prefix caching |
-| 12.1 | Continuous batching and scheduling |
-| 12.2 | Serving engines: vLLM, SGLang, constrained decoding |
-| 13.1 | Quantization |
-| 13.2 | Speculative decoding |
-| 14.1 | Distributed inference: TP, EP, data-parallel attention |
-| 14.2 | PD disaggregation, KV transfer, Dynamo |
-| 15.1 | Agents: architecture, tool calling, agentic workloads |
-| 15.2 | Agents for performance optimization |
-| 16.1 | Post-Training I: SFT, PEFT, DPO |
-| 16.2 | Post-Training II: PPO, GRPO, RLVR |
-| 17.1 | Post-training systems: rollouts, verifiers, environments |
-| 17.2 | Asynchronous RL |
-| 18 | *Buffer week* |
-
-: {tbl-colwidths="[12, 88]"}
-
-### Assessment
-
-| Component | Weight |
-|---|---|
-| In-class  Quizzes | TBD |
-| Experiment-and-analysis assignments | TBD |
-| Project | TBD |
 
 ## References {#references}
 
-- [*Main reference*] Chris Fregly, [*AI Systems Performance Engineering*](https://www.oreilly.com/library/view/ai-systems-performance-engineering/9798341627772/) (O'Reilly, 2025). 
-- Sebastian Raschka, [*Build a Large Language Model (From Scratch)*](https://www.manning.com/books/build-a-large-language-model-from-scratch) (Manning, 2024).
-- Wen-mei W. Hwu, David B. Kirk, and Izzat El Hajj, [*Programming Massively Parallel Processors*](https://shop.elsevier.com/books/programming-massively-parallel-processors/hwu/978-0-443-43900-1), 5th ed. (Morgan Kaufmann, 2026).
-- Jacob Austin et al., [*How to Scale Your Model*](https://jax-ml.github.io/scaling-book/) (Google DeepMind).
-- Hugging Face, [*The Ultra-Scale Playbook*](https://huggingface.co/spaces/nanotron/ultrascale-playbook).
-- Fuheng Wu and Gang Zhao, [*Distributed AI Systems*](https://distaisys.com/) (Packt).
-- Blogs, Tech reports and papers as referenced in the lectures.
+| Reference | Primary use |
+|---|---|
+| Chris Fregly, [*AI Systems Performance Engineering*](https://www.oreilly.com/library/view/ai-systems-performance-engineering/9798341627772/) (O'Reilly, 2025) | Main course reference |
+| Wen-mei W. Hwu, David B. Kirk, and Izzat El Hajj, [*Programming Massively Parallel Processors*](https://shop.elsevier.com/books/programming-massively-parallel-processors/hwu/978-0-443-43900-1), 5th ed. (Morgan Kaufmann, 2026) | GPU architecture and CUDA |
+| Sebastian Raschka, [*Build a Large Language Model (From Scratch)*](https://www.manning.com/books/build-a-large-language-model-from-scratch) (Manning, 2024) | LLM implementation |
+| Jacob Austin et al., [*How to Scale Your Model*](https://jax-ml.github.io/scaling-book/) (Google DeepMind) | Roofline modeling and scaling |
+| Hugging Face, [*The Ultra-Scale Playbook*](https://huggingface.co/spaces/nanotron/ultrascale-playbook) | Distributed training |
+| Fuheng Wu and Gang Zhao, [*Distributed AI Systems*](https://distaisys.com/) (Packt) | Distributed ML infrastructure |
 
+: {tbl-colwidths="[72, 28]"}
 
+*Selected papers, tech blogs and codebases*

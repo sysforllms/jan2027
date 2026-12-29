@@ -49,11 +49,16 @@ section[id] {
 }
 
 .instructor-info p {
-  margin-bottom: 0.25rem;
+  margin-bottom: 0.35rem;
   font-size: 0.94rem;
+}
+
+.instructor-info p:nth-child(2) {
+  color: #5c6670;
+  font-size: 0.88rem;
 }
 
 .instructor-info p:last-child {
   margin-bottom: 0;
-  color: #5c6670;
+  color: #373a3c;
 }
